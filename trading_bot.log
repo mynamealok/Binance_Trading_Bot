@@ -1,0 +1,41 @@
+2026-06-01 21:30:26,179 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780329626179}
+2026-06-01 21:30:26,768 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:30:26,768 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:31:00,035 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 65000.0, 'timestamp': 1780329660035}
+2026-06-01 21:31:00,353 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:31:00,353 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:31:40,911 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 65000.0, 'timestamp': 1780329700911}
+2026-06-01 21:31:41,600 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:31:41,600 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:31:56,091 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780329716091}
+2026-06-01 21:31:56,377 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:31:56,377 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:39:16,200 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780330156200}
+2026-06-01 21:39:16,640 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:39:16,640 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:39:46,088 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780330186088}
+2026-06-01 21:39:46,761 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:39:46,761 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:41:57,283 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780330317283}
+2026-06-01 21:41:57,721 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:41:57,721 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:42:22,949 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 65000.0, 'timestamp': 1780330342949}
+2026-06-01 21:42:23,246 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:42:23,246 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:42:41,226 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 65000.0, 'timestamp': 1780330361226}
+2026-06-01 21:42:41,555 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:42:41,555 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 21:48:55,848 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780330735847}
+2026-06-01 21:48:56,552 - bot.client - ERROR - Network/API Error: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 21:48:56,552 - bot.client - ERROR - API Error Content: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-06-01 22:03:15,967 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780331595967}
+2026-06-01 22:03:16,384 - bot.client - ERROR - Network/API Error: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 22:03:16,384 - bot.client - ERROR - API Error Content: {"code":-2019,"msg":"Margin is insufficient."}
+2026-06-01 22:06:11,737 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780331771737}
+2026-06-01 22:06:12,379 - bot.client - ERROR - Network/API Error: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 22:06:12,379 - bot.client - ERROR - API Error Content: {"code":-2019,"msg":"Margin is insufficient."}
+2026-06-01 22:16:22,376 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780332382368}
+2026-06-01 22:16:23,002 - bot.client - INFO - API Response: {'orderId': 13713066745, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'xs2Lpi4TFzdYxScWbL4WYa', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780332382553}
+2026-06-01 22:16:31,361 - bot.client - INFO - API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 65000.0, 'timestamp': 1780332391358}
+2026-06-01 22:16:31,721 - bot.client - ERROR - Network/API Error: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order
+2026-06-01 22:16:31,721 - bot.client - ERROR - API Error Content: {"code":-4024,"msg":"Limit price can't be lower than 67785.71."}
